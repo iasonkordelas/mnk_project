@@ -1,1 +1,24 @@
 Smartbot in Class Datei Player 
+Player Input
+
+
+1. RandomPlayer: wählt zufällig aus den momentan freien Feldern. Sie ist die einfache Vergleichsbasis
+2. SmartPlayer: wählt einen begründeten Zug anhand des Spielzustands. Sie muss nachweisbar besser spielen
+als die Zufallsstrategie.
+
+Mindestanforderungen an SmartPlayer
+Eure Strategie soll die folgenden Situationen erkennen und sinnvoll berücksichtigen:
+• Sofort gewinnen: Falls ein eigener Zug unmittelbar zum Sieg führt, soll sie einen solchen Zug wählen.
+MNK · Projektaufgabe | Seite 2• Sofort verteidigen: Falls die Gegenseite im nächsten Zug gewinnen könnte und kein eigener Sofortsieg möglich
+ist, soll sie den unmittelbaren Sieg nach Möglichkeit verhindern.
+• Ketten bewerten: Zwei eigene Zeichen in einer potenziellen K-er-Linie sollen als strategisches Muster erkannt
+werden.
+• Lücken berücksichtigen: Beispielsweise X . X darf nicht schlicht wie zwei völlig unabhängige Zeichen
+behandelt werden.
+• Alle Richtungen berücksichtigen: insbesondere beide Diagonalrichtungen.
+• Freie Felder beachten: Eine aussichtsreiche K-er-Linie ist nur dann ausbaubar, wenn sie nicht durch ein
+gegnerisches Zeichen blockiert ist.
+Ihr entscheidet selbst, ob ihr mit einem System aus vielen fest-definierten Regeln, einer Bewertungsfunktion oder
+mit einer Suche arbeitet. Dokumentiert euren Ansatz und seine Grenzen.
+Smartbot in Class Datei Player 
+
