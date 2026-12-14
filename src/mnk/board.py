@@ -15,9 +15,12 @@ class Board:
         self.n = n
         self.k = k
         self.array = pd.DataFrame(np.full((n,m),0),columns=abc[:m],index=range(1,n+1)) #hiermit arbeiten, wenn Stein gesetzt wird oder für die Prüfung oder so plz
-        self.board = self.array.replace(0, ".").replace(1, "X").replace(2, "O") #das hier ist nur zur Darstellung, 0 -> ., 1 -> X, 2 -> O
+       
+    def display(self): #das hier ist nur zur Darstellung, 0 -> ., 1 -> X, 2 -> O
+        print(self.array.replace(0, ".").replace(1, "X").replace(2, "O"))
 
 #Generierung der einzelnen Levels, siehe Punkt 2 bei der Vorgabe
 level_1 = Board(5,5,4) 
 level_2 = Board(8,8,4)
 level_3 = Board(10,10,5)
+
