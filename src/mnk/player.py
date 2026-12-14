@@ -23,5 +23,3 @@ class Player:
             else: 
                 print ("Feld bereits belegt.")
 
-
-
