@@ -16,7 +16,7 @@ class Board:
         self.k = k
         self.array = pd.DataFrame(np.full((n,m),0),columns=abc[:m],index=range(1,n+1)) #hiermit arbeiten, wenn Stein gesetzt wird oder für die Prüfung oder so plz
 
-    def display(self):
+    def display(self): #zeigt das aktuelle Board mit ".", X, O an
         print(self.array.replace(0, ".").replace(1, "X").replace(2, "O"))
 
     
