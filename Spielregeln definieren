@@ -1,0 +1,14 @@
+Spielregeln definieren
+
+0 = Freies Feld
+1 = Spieler 1
+2 = Spieler 2
+
+1.Die Spieler wechseln sich nach jedem Move ab
+# wer anfängt kann man entweder vorher festlegen, oder per random.choice zufälleg entscheiden lassen.
+2. Ein Zug ist legal, wenn ein Move auf ein freies Feld plaziert wird, doppelte Plazierungen sind nicht zulässig.
+3. es darf Horizontal,Vertikal und diagonal gespielt werden.
+4. Das Spiel endet wenn entweder spieler 1 oder 2 bei 5x5/8x8 k=4 oder 10x10 k=5 haben.
+5. das spiel kann auch enden, wenn kein legaler Zug mehr möglich ist
+#eventuell, wenn noch zeit: Parallel zu jedem Zug chancen des siegs, des jeweiligen spieler berechnen und berechnen
+wie viele legale Züge noch möglich sind oder ob zum ende hin ob das Spiel überhaupt einen Sieger haben wird

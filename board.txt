@@ -1,0 +1,19 @@
+Klasse Board – Spielfeld und Spielregeln
+-Spielzüge auf dem Spielfeld speichern
+-Regeln kennen nach denen ein Zug gültig ist und jemand gewinnt
+-m: int – Anzahl der Zeilen   z.B. 1-10
+-n: int – Anzahl der Spalten  z.B. A-J
+-k: int – Anzahl der aufeinanderfolgenden Steine, die für einen Sieg benötigt werden.
+-array: numpy.ndarray – zweidimensionales Integer-Array der Form (m, n) mit den Werten 0, 1 und 2
+-0: Feld ist frei, Anzeige im Terminal: .
+-1: Spieler 1, Anzeige im Terminal: X
+-2: Spieler 2, Anzeige im Terminal: O
+-Input Beispiel: board.array[0, 0]
+
+
+-Board(m, n, k) erstellt ein leeres Spielfeld 
+-place(Zeile, Spalte, player_number) setzt an der angegebenen Stelle den Wert 1 oder 2
+-display() gibt das aktuelle Spielfeld lesbar in der Konsole aus, sodass 0, 1, oder 2 für Menschen als ., X und O
+erkennbar sind. 
+-winner() prüft waagerechte, senkrechte und beide diagonalen Gewinnreihen und liefert 1 bei einem Sieg von
+Spieler 1, 2 bei einem Sieg von Spieler 2 oder None, wenn es derzeit keinen Gewinner gibt

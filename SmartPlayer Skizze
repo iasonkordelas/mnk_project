@@ -1,0 +1,19 @@
+Class SmartPlayer
+
+Erbt von Klasse Player
+Befolgt die gleichen Regeln
+
+Gegner Fängt an:
+wenn Gegner Move plaziert, eigenen Move direkt daneben placen
+wenn Gegner 2 moves aneinander hat, mit eigenem Move blocken.
+Gegner darf nie 3 Moves aneinander haben ohne, das eine Seite geblockt ist.
+
+SmartPlayer fängt an:
+1.zweiten move neben den ersten, aber nie gegenüber vom gegner,wenn der erste Move zwischen dem zweiten und dem ersten des gegners liegen würde.
+2.Wenn Gegner mit zweiten Move, 2er Reihe von SmartPlayer schließt, neue Reihe anfangen, mit logik von 1.
+3.neue Reihe darf nur an die erste Reihe angebaut werden,
+  wenn mindestens 2-3 Felder(bei 5x5 Array/8x8 und k=4) oder 3 Felder (bei 10x10 array K=5) in beide Richtungen Frei sind.
+4.Wenn nicht genug Felder Frei sind, dann Komplett neue Reihe anfangen.
+4.1Neuer Platz für  Reihe braucht mindestens 6 Felder bei K=4 und 7 Felder bei K=5, damit bei K=4 bzw. K=5 auf beiden Seiten noch Moves Plaziert werden können.
+4.2Neuer Platz für Reihe braucht entweder 6,7 Freie Felder, besser noch 6,7 Felder in denen bereits Moves(Steine) des SmartPlayer sind um durch weniger Moves die Moves(Steine) zu connecten
+5.versuchen 3er Reihe an Moves zu haben, mit beiden Enden offen.
