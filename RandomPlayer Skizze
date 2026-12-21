@@ -1,0 +1,5 @@
+Class RandomPlayer:
+
+Erbt von Klasse Player
+Befolgt die gleichen Regeln
+Plaziert irgendwo einen legalen move ohne logik

@@ -1,0 +1,21 @@
+'''- alle Klassen inklusive Methoden in GAME.py  importen
+
+→ damit dort gespielt wird quasi
+
+- enthält nur Spielregeln
+- game_loop hier geschrieben, der auf alles zugreift und aufruft
+- start () als Funktion zum Start des Spieles und zur Auswahl vom Modus (SMARTBOT: Random, Smart; Gegenspieler, Gameboard-größe/Level)
+
+→ game_loop startet im Anschluss (muss gekoppelt sein, kann nur nach start starten)
+
+#### Game_loop (m, n, k, player_1, player_2)
+
+- while Schleife → while .winner None….
+- es muss zwischen Player 1 und 2 hin und her springen
+- Spielzüge erkenn und richtig darstellen auf dem BOARD
+- nach jedem Zug mit .winner() prüfen, ob es einen Gewinner gibt und ggf diesen ausgeben und spiel beenden eg. loop beenden (break)→ play again? Option
+- unabhängig von spielboard Größe
+
+#### choose_move (board)
+
+- setzt Zug mit board.place () → eine Methode der Klasse Board '''
