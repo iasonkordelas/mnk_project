@@ -4,10 +4,16 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 authors = [
-    { name = "Iasonas Kordelas", email = "iason.kordelas@gmail.com"}
+    { name = "Iasonas Kordelas", email = "iason.kordelas@gmail.com"},
+    { name = "Daria Lufen", email = "daria.lufen@gmail.com"},
+    { name = "Maximilian John von Zydowitz", email = "maxvonnzydowitz@gmail.com"},
+    { name = "Bela Bunde", email = "bela.b.bunde.de@gmail.com"}
 ]
 requires-python = ">=3.15"
-dependencies = []
+dependencies = [
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+]
 
 [project.scripts]
 mnk-project = "mnk_project:main"
@@ -16,4 +22,3 @@ mnk-project = "mnk_project:main"
 requires = ["uv_build>=0.13.7,<0.14.0"]
 build-backend = "uv_build"
 
-hsd
