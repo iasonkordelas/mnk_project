@@ -1,3 +1,5 @@
+from .board import abc
+
 class Player:
     def __init__(self, name: str, player_number: int):
         self.name = name
@@ -8,18 +10,24 @@ class Player:
         while True:
             try:
                 zug = input("Wähle deinen Zug: ")
-                row = int(zug[:-1]) #wählt alles außer letztes zeichen aus, damit auch zweistellige Ziffern erkannt werden 
-                column = zug[-1].lower() #.lower(), damit auch großgeschriebene Züge erkannt werden
-            except ValueError:
+                row_raw = int(zug[:-1]) #wählt alles außer letztes zeichen aus, damit auch zweistellige Ziffern erkannt werden 
+                column_raw = zug[-1].lower() #.lower(), damit auch großgeschriebene Züge erkannt werden
+                
+                column = abc.index(column) #Umwandlung in index fürs array
+                row = row_raw - 1
+            
+            except (ValueError, IndexError): #Value: "abc" kann nicht als zahl umgewandelt werden , Index: bei leerer Eingabe bspw.
                 print ("Bitte gültigen Zug eingeben. Beispiel: 3b")
                 continue
 
-            if row not in board.array.index or column not in board.array.columns:
+            if row not in range(board.m) or column not in range(board.n):
                 print ("Zug nicht möglich! Außerhalb des Boards.")
                 continue
 
-            if board.array.loc[row, column] == 0: #Prüfung, ob Feld frei ist 
+            if board.array[row, column] == 0: #Prüfung, ob Feld frei ist 
                 return (row, column)
             else: 
                 print ("Feld bereits belegt.")
+
+
 
