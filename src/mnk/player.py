@@ -5,6 +5,13 @@ class Player:
         self.name = name
         self.player_number = player_number
 
+    def choose_move(self, board): #Methode soll in Basisklasse stehen aber für eigneen Klasse definiert werden
+        raise NotImplementedError
+
+class HumanPlayer(Player):
+    def __init__(self, name, player_number):
+        super().__init__(name, player_number)
+
     def choose_move (self, board):
         
         while True:
