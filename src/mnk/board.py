@@ -50,8 +50,7 @@ class Board:
 #"If winner() ==True: break, print(f"{playerx} won"), else: pass"sollte in die Game funktion reingeschrieben werden irgendwie
 
   
-    def place (self, tupel, player_number):
-        row, col = tupel
+    def place (self, row, col, player_number):
         self.array[row, col] = player_number
 
 
