@@ -3,13 +3,13 @@ from .player import Player
 
 class Game :
 
-    def __init__(self, m:int, n:int, k:int, player_1:Player, player_2:Player):
+    def __init__(self, m:int, n:int, k:int, player1:Player, player2:Player):
         self.m = m
         self.n = n
         self.k = k
         self.board = Board(m, n, k)
-        self.player_1 = player_1
-        self.player_2 = player_2
+        self.player1 = player1
+        self.player2 = player2
 
         if player_1.player_number != 1 or player_2.player_number != 2:
             raise ValueError("Falsche Spielernummer")
@@ -36,7 +36,7 @@ class Game :
                 print("Spieler 2 hat gewonnen!")
                 break
 
-            if current_player == self.player_1:
-                current_player = self.player_2
+            if current_player == self.player1:
+                current_player = self.player2
             else:
-                current_player = self.player_1
+                current_player = self.player1
