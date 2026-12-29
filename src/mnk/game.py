@@ -27,7 +27,8 @@ class Game :
         while self.board.winner() is None:
             print(f"{current_player.name} ist dran!")
             zug = current_player.choose_move(self.board)
-            self.board.place(zug, current_player.player_number)
+            row, col = zug
+            self.board.place(row, col, current_player.player_number)
             self.board.display()
 
             if self.board.winner() == 1:
