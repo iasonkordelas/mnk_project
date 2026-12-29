@@ -31,11 +31,12 @@ class Game :
             self.board.place(row, col, current_player.player_number)
             self.board.display()
 
-            if self.board.winner() == 1:
-                print("Spieler 1 hat gewonnen!")
+            if self.board.winner() is not None:
+                print(f"{current_player.name} hat gewonnen!")
                 break
-            if self.board.winner() == 2:
-                print("Spieler 2 hat gewonnen!")
+            
+            if self.board.array[self.board.array == 0].size == 0: #Prüfung,ob es freie Felder (mit 0) gibt
+                print("Unentschieden!")
                 break
 
             if current_player == self.player1:
