@@ -21,10 +21,11 @@ class Game :
             self.game_loop()
 
     def game_loop(self):
-        current_player = self.player_1
+        current_player = self.player1
+        self.board.display()
         
         while self.board.winner() is None:
-            self.board.display()
+            print(f"{current_player.name} ist dran!")
             zug = current_player.choose_move(self.board)
             self.board.place(zug, current_player.player_number)
             self.board.display()
