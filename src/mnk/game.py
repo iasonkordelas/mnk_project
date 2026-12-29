@@ -11,7 +11,7 @@ class Game :
         self.player1 = player1
         self.player2 = player2
 
-        if player_1.player_number != 1 or player_2.player_number != 2:
+        if player1.player_number != 1 or player2.player_number != 2:
             raise ValueError("Falsche Spielernummer")
 
     def start(self):
