@@ -15,15 +15,12 @@ class Game :
             raise ValueError("Falsche Spielernummer")
 
     def start(self):
-        start = input ("Spiel starten? (j/n): ")
-
-        if start.lower() == "j":
-            self.game_loop()
+        self.game_loop()
 
     def game_loop(self):
         current_player = self.player1
         self.board.display()
-        
+
         while self.board.winner() is None:
             print(f"{current_player.name} ist dran!")
             zug = current_player.choose_move(self.board)
